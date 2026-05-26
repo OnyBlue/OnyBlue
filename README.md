@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# ¡Hola! Soy [Tu Nombre] 👋
+# ¡Hola! Soy OMAR POOT 👋
 
 ## 🚀 Sobre mí
 ¡Bienvenido a mi perfil de GitHub! Soy un estudiante apasionado por el desarrollo de software y la tecnología. Me encanta crear soluciones eficientes, trabajar en proyectos de desarrollo móvil, sistemas embebidos (IoT) y bases de datos.
@@ -42,18 +42,11 @@ Here are some ideas to get you started:
 
 ## 📁 Proyectos Destacados
 
-### 📱 [Nombre del Proyecto de App Móvil]
+### 📱 [ECOSORT de App Móvil]
 *Aplicación móvil multiplataforma desarrollada en React Native.*
 - **Características:** Integración con bases de datos en tiempo real y componentes de UI fluidos.
 - **Tecnologías:** React Native, Firebase, Git.
 
-### ⚙️ [Nombre del Proyecto de IoT / Smart City]
-*Sistema de automatización basado en hardware y software.*
-- **Características:** Conectividad Wi-Fi, lectura de sensores e integración con servicios en la nube para el procesamiento de datos.
-- **Tecnologías:** ESP32, Firebase, C++.
-
----
-
 ## 📫 Cómo contactarme
-- 💼 [LinkedIn](https://linkedin.com/in/tu-usuario)
-- 📧 tu-correo@email.com
+- 💼 [LinkedIn](www.linkedin.com/in/poot-chan-omar-alejandro-90a651294)
+- 📧 omarpc106@gmail.com
